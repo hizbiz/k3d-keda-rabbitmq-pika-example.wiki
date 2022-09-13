@@ -90,8 +90,8 @@ Check the output to see cluster *test* is created.
 ```bash
 k3d cluster ls
 ```
-Check the output to see cluster *test* is listed.
-Let's use [kubectl](https://kubernetes.io/docs/reference/kubectl/kubectl/) to verify the newly created cluster
+Check the output to see the newly created cluster *test* is listed.
+Let's verify the newly created cluster *test* is accessible through [kubectl](https://kubernetes.io/docs/reference/kubectl/kubectl/).
 ```bash
 kubectl cluster-info
 ```
@@ -102,4 +102,4 @@ k3d cluster delete test
 ```
 Check the output to see cluster *test* is deleted.
 
-Congratulation! if you have come so far, you have a [K3D](https://k3d.io/) [kubernetes](https://kubernetes.io/) develop/test environment.
+Congratulation! if you have come so far, you have a brand new [K3D](https://k3d.io/) [kubernetes](https://kubernetes.io/) environment.
