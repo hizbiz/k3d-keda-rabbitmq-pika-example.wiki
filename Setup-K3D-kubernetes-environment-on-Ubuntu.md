@@ -1,5 +1,5 @@
 ## Preconditon
-Assuming we have an [Ubuntu](https://ubuntu.com/) 20.04+ environment as our starting point. If you don't have, you will have to install it manually or use our multipass template to create it automatically.
+This page assumes we have an [Ubuntu](https://ubuntu.com/) 20.04+ environment as our starting point.
 
 ## Steps to setup [K3D](https://k3d.io/) environment
 ### 1. Install required packages
